@@ -1,0 +1,1944 @@
+{
+  "characters": [
+    {
+      "id": "michael_orr_warcaster",
+      "name": "Michael Orr",
+      "charClass": "War-caster",
+      "faction": "N/A",
+      "level": 5,
+      "rank": "Soldier",
+      "xp": 448,
+      "xpMax": 500,
+      "defense": 3,
+      "speed": 30,
+      "currencyLabel": "Universals",
+      "currency": 349,
+      "accent": "--chart-1",
+      "stats": [
+        {
+          "id": "might",
+          "name": "Might",
+          "value": 2,
+          "description": "Physical power, health, endurance",
+          "manualMod": null
+        },
+        {
+          "id": "agility",
+          "name": "Agility",
+          "value": 0,
+          "description": "Speed, dexterity, fine motor skills",
+          "manualMod": null
+        },
+        {
+          "id": "willpower",
+          "name": "Willpower",
+          "value": 6,
+          "description": "Focus, magic capacity, mental grit, perception",
+          "manualMod": null
+        },
+        {
+          "id": "luck",
+          "name": "Luck",
+          "value": 0,
+          "description": "Fortune, critical chance, social",
+          "manualMod": null
+        }
+      ],
+      "vitals": [
+        {
+          "id": "hp",
+          "name": "Health",
+          "short": "HP",
+          "current": 25,
+          "max": 5,
+          "regenBase": 0,
+          "colorVar": "--success"
+        },
+        {
+          "id": "mana",
+          "name": "Mana",
+          "short": "Mana",
+          "current": 8,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--chart-1"
+        },
+        {
+          "id": "stamina",
+          "name": "Stamina",
+          "short": "Stm",
+          "current": 3,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--warning"
+        }
+      ],
+      "setBonuses": [],
+      "food": {
+        "active": false,
+        "name": "Meat Stew",
+        "notes": "+1 might, +1 agility (unspecified in original sheet), +1 Willpower, +1 hp regen",
+        "bonuses": [
+          {
+            "id": "fb1",
+            "target": "stat:might",
+            "amount": 1
+          },
+          {
+            "id": "fb2",
+            "target": "stat:agility",
+            "amount": 1
+          },
+          {
+            "id": "fb3",
+            "target": "stat:willpower",
+            "amount": 1
+          },
+          {
+            "id": "fb4",
+            "target": "regen:hp",
+            "amount": 1
+          }
+        ]
+      },
+      "skills": [
+        {
+          "id": "sk1",
+          "name": "Athletics",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk2",
+          "name": "Perception",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk3",
+          "name": "Endurance",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk4",
+          "name": "Survival",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk5",
+          "name": "Stealth",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk6",
+          "name": "Lore",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk7",
+          "name": "Sleight",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk8",
+          "name": "Insight",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk9",
+          "name": "Acrobatics",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk10",
+          "name": "Crafting",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk11",
+          "name": "Intimidation",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk12",
+          "name": "Medicine",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk13",
+          "name": "Deception",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk14",
+          "name": "Nature",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ab1",
+          "name": "Elementalist",
+          "kind": "elementalist",
+          "costLabel": "1 mana",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "",
+          "isActive": false,
+          "selectedElement": "fire",
+          "notes": "For 1 minute change the damage type of your main hand weapon to deal fire, water, or lightning damage; one attack each turn you may add your willpower modifier to the damage."
+        },
+        {
+          "id": "ab2",
+          "name": "Mana Dart",
+          "kind": "mana_dart",
+          "costLabel": "1 mana per dart",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "1d4",
+          "dartCount": 1,
+          "scalingStatId": "willpower",
+          "notes": "Shoot at a single target within 100 feet; each dart does 1d4 magic damage plus add in your willpower modifier for each action point used."
+        },
+        {
+          "id": "ab3",
+          "name": "Cautious",
+          "kind": "cautious",
+          "costLabel": "Passive",
+          "costVital": "none",
+          "costAmount": 0,
+          "dice": "",
+          "notes": "If you have less than half your mana get +1 defense; if you have no mana get +3 defense."
+        },
+        {
+          "id": "ab_ryqy6tf",
+          "name": "Repel",
+          "kind": "generic",
+          "costLabel": "1 mana",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "Slam the groud damaging and knocking back everyone within 5 feet of you 10 feet away, or damage and knock back 1 target within 10 feet of you 10 feet away."
+        }
+      ],
+      "gear": [
+        {
+          "id": "g1",
+          "slot": "Helmet",
+          "item": "Studded leather helmet ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_m3a50b0",
+              "type": "vital_mod",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 2
+            },
+            {
+              "id": "gm_kt69nqe",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "slot": "Neck",
+          "item": "Studded leather necklace ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_ueoqtft",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_4ba0t57",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "slot": "Main Hand",
+          "item": "Reinforced staff",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm1",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "g4",
+          "slot": "Torso",
+          "item": "Studded leather chest",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_bzd8g7e",
+              "type": "regenerate",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_njsityt",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "slot": "Off-Hand",
+          "item": "Bone Shield",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "gm2",
+              "type": "stat_mod",
+              "sub": "might",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "slot": "Arms",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        },
+        {
+          "id": "g7",
+          "slot": "Left Wrist / Ring",
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_bvz40cd",
+              "type": "siphon",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_s7m67wl",
+              "type": "vital_mod",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "slot": "Right Wrist / Ring",
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_i144t9k",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_8754jyk",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "slot": "Legs",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        },
+        {
+          "id": "g10",
+          "slot": "Feet",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        },
+        {
+          "id": "g_ki6cyd0",
+          "slot": "Set bonus",
+          "item": "Studded leather",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_w1ma5ba",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 3
+            },
+            {
+              "id": "gm_l4hlbsj",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_bzd29hn",
+              "type": "regenerate",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_8yynpx9",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "id": "w1",
+          "category": "Primary Weapon",
+          "name": "Reinforced staff ",
+          "range": "5 feet",
+          "attackBonus": 0,
+          "damage": "1d8",
+          "damageType": "Bludgeoning ",
+          "notes": "Can be thrown 60 feet"
+        },
+        {
+          "id": "w2",
+          "category": "Secondary Weapon",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        },
+        {
+          "id": "w3",
+          "category": "Backup / Unarmed",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        }
+      ],
+      "inventory": [],
+      "notes": "Imported from War-caster_Mike_(1)-gdicpw.docx.\n\n• Vital scaling active: Base 5 HP + (Might mod × 5) = 20 HP, Agility mod × 1 = 0 Stamina, Willpower mod × 1 = 6 Mana.\n\n• Meat Stew food buff toggle starts OFF so displayed Might mod (+3 from 2 base + 1 Bone Shield) and HP Regen (+2) match the original sheet verbatim. Toggle 'Apply buffs' ON to preview +1 Might, +1 Agility, +1 Willpower, and +1 HP Regen.\n• Note: The original document listed '+agility' without a number; defaulted to +1 and editable in the Food section."
+    },
+    {
+      "id": "chad_wasmer_ranger",
+      "name": "Chad Wasmer",
+      "charClass": "Ranger",
+      "faction": "N/A",
+      "level": 5,
+      "rank": "Soldier",
+      "xp": 448,
+      "xpMax": 500,
+      "defense": 9,
+      "speed": 30,
+      "currencyLabel": "Universals",
+      "currency": 343,
+      "accent": "--chart-2",
+      "stats": [
+        {
+          "id": "might",
+          "name": "Might",
+          "value": 4,
+          "description": "Physical power, health, endurance",
+          "manualMod": null
+        },
+        {
+          "id": "agility",
+          "name": "Agility",
+          "value": 3,
+          "description": "Speed, dexterity, fine motor skills",
+          "manualMod": null
+        },
+        {
+          "id": "willpower",
+          "name": "Willpower",
+          "value": 0,
+          "description": "Focus, magic capacity, mental grit, perception",
+          "manualMod": null
+        },
+        {
+          "id": "luck",
+          "name": "Luck",
+          "value": 1,
+          "description": "Fortune, critical chance, social",
+          "manualMod": null
+        }
+      ],
+      "vitals": [
+        {
+          "id": "hp",
+          "name": "Health",
+          "short": "HP",
+          "current": 25,
+          "max": 5,
+          "regenBase": 0,
+          "colorVar": "--success"
+        },
+        {
+          "id": "mana",
+          "name": "Mana",
+          "short": "Mana",
+          "current": 0,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--chart-1"
+        },
+        {
+          "id": "stamina",
+          "name": "Stamina",
+          "short": "Stm",
+          "current": 12,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--warning"
+        }
+      ],
+      "setBonuses": [
+        {
+          "id": "sb_irmgqxd",
+          "name": "Studded leather(6/6)",
+          "mods": [
+            {
+              "id": "sbm_xjpz7jz",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 3
+            },
+            {
+              "id": "sbm_r830sd8",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_3lj0hhm",
+              "type": "regenerate",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_8d06su6",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "food": {
+        "active": false,
+        "name": "Steak",
+        "notes": "+1 might, +1 stamina, +1 hp regen",
+        "bonuses": [
+          {
+            "id": "cfb1",
+            "target": "stat:might",
+            "amount": 1
+          },
+          {
+            "id": "cfb2",
+            "target": "max:stamina",
+            "amount": 1
+          },
+          {
+            "id": "cfb3",
+            "target": "regen:hp",
+            "amount": 1
+          }
+        ]
+      },
+      "skills": [
+        {
+          "id": "sk_7snpw6w",
+          "name": "Athletics",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_izr7ij2",
+          "name": "Perception",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_2q0wq59",
+          "name": "Endurance",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_awrut3c",
+          "name": "Survival",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_k4qw0t2",
+          "name": " StealthlaetSStealth",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_wjwgu8c",
+          "name": "Lore",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_f21ya1p",
+          "name": "Sleight",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_g91y85o",
+          "name": "Insight",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_98cpzdm",
+          "name": "Acrobatics",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_zsrw294",
+          "name": "Crafting",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_uk3fd8j",
+          "name": "Intimidation",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_ze0aujo",
+          "name": "Medicine",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_j1cqczc",
+          "name": "Deception",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_kvtitsg",
+          "name": "Nature",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        }
+      ],
+      "abilities": [
+        {
+          "id": "cab1",
+          "name": "Keen Eye",
+          "kind": "keen_eye",
+          "costLabel": "1 stamina",
+          "costVital": "stamina",
+          "costAmount": 1,
+          "dice": "",
+          "isActive": false,
+          "notes": "Gain improved critical on all enemies you see within 100 feet of you."
+        },
+        {
+          "id": "cab2",
+          "name": "Precision Shot",
+          "kind": "precision_shot",
+          "costLabel": "1 stamina per target",
+          "costVital": "stamina",
+          "costAmount": 1,
+          "targetCount": 1,
+          "dice": "",
+          "notes": "For 1 minute, one attack a turn against any of the chosen targets adds your might and agility modifier to the damage."
+        },
+        {
+          "id": "cab3",
+          "name": "Stalker",
+          "kind": "stalker",
+          "costLabel": "Passive",
+          "costVital": "none",
+          "costAmount": 0,
+          "dice": "",
+          "notes": "Passive: gain double your agility modifier to all stealth checks and add your agility modifier to all perception checks."
+        },
+        {
+          "id": "ab_wg0z6qa",
+          "name": "Quick shot",
+          "kind": "generic",
+          "costLabel": "1 stamina ",
+          "costVital": "stamina",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "Fire a second shot at the same or different target with no modifier damage."
+        }
+      ],
+      "gear": [
+        {
+          "id": "cg1",
+          "slot": "Helmet",
+          "item": "Studded leather helmet ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_i66xwuu",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_1bgji9v",
+              "type": "elemented",
+              "sub": "Lightning",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "cg2",
+          "slot": "Neck",
+          "item": "Studded leather necklace ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_710q2s5",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_1p8dzpw",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "cg3",
+          "slot": "Main Hand",
+          "item": "Longbow",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "cgm1",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "cg4",
+          "slot": "Torso",
+          "item": "Studded leather chest piece",
+          "rarity": "",
+          "mods": [
+            {
+              "id": "gm_awj3c00",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_mv0z1je",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "cg5",
+          "slot": "Off-Hand",
+          "item": "Bone Shield",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "cgm2",
+              "type": "vital_mod",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "cg6",
+          "slot": "Arms",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        },
+        {
+          "id": "cg7",
+          "slot": "Left Wrist / Ring",
+          "item": "Studded leather gloves",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_33n7w26",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_svka10o",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "cg8",
+          "slot": "Right Wrist / Ring",
+          "item": "Studded leather gloves ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_pjav8s7",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_wxzjny9",
+              "type": "vital_mod",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "cg9",
+          "slot": "Legs",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        },
+        {
+          "id": "cg10",
+          "slot": "Feet",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        }
+      ],
+      "weapons": [
+        {
+          "id": "cw1",
+          "category": "Primary Weapon",
+          "name": "Longbow ",
+          "range": "5 feet",
+          "attackBonus": 0,
+          "damage": "1d8",
+          "damageType": "piercing",
+          "notes": "Range 240 feet, requires arrows"
+        },
+        {
+          "id": "cw2",
+          "category": "Secondary Weapon",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        },
+        {
+          "id": "cw3",
+          "category": "Backup / Unarmed",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        }
+      ],
+      "inventory": [],
+      "notes": "Imported from Chad_wasmer_(2)-pp3ozo.docx.\n\n• Vital scaling active: Base 5 HP + (4 Might × 5) = 25 HP; 3 Agility + 2 Bone Shield = 5 Stamina; 0 Willpower = 0 Mana.\n• Steak food buff toggle starts OFF so initial sheet numbers match the DOCX verbatim.\n• Regen values weren't listed in the original DOCX (base set to 0 — adjust as needed).\n• Stalker passive is automatically factored into Stealth (2× Agility) and Perception (+Agility) skill rolls."
+    },
+    {
+      "id": "cale_eppenauer_warrior",
+      "name": "Cale Eppenauer",
+      "charClass": "Warrior",
+      "faction": "N/A",
+      "level": 5,
+      "rank": "Soldier",
+      "xp": 448,
+      "xpMax": 500,
+      "defense": 6,
+      "speed": 30,
+      "currencyLabel": "Universals",
+      "currency": 349,
+      "accent": "--chart-3",
+      "stats": [
+        {
+          "id": "might",
+          "name": "Might",
+          "value": 5,
+          "description": "Physical power, health, endurance",
+          "manualMod": null
+        },
+        {
+          "id": "agility",
+          "name": "Agility",
+          "value": 2,
+          "description": "Speed, dexterity, fine motor skills",
+          "manualMod": null
+        },
+        {
+          "id": "willpower",
+          "name": "Willpower",
+          "value": 0,
+          "description": "Focus, magic capacity, mental grit, perception",
+          "manualMod": null
+        },
+        {
+          "id": "luck",
+          "name": "Luck",
+          "value": 1,
+          "description": "Fortune, critical chance, social",
+          "manualMod": null
+        }
+      ],
+      "vitals": [
+        {
+          "id": "hp",
+          "name": "Health",
+          "short": "HP",
+          "current": 50,
+          "max": 5,
+          "regenBase": 1,
+          "colorVar": "--success"
+        },
+        {
+          "id": "mana",
+          "name": "Mana",
+          "short": "Mana",
+          "current": 0,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--chart-1"
+        },
+        {
+          "id": "stamina",
+          "name": "Stamina",
+          "short": "Stm",
+          "current": 5,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--warning"
+        }
+      ],
+      "setBonuses": [
+        {
+          "id": "sb_gac42km",
+          "name": "Studded leather (6/6)",
+          "mods": [
+            {
+              "id": "sbm_dgjlo8d",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 3
+            },
+            {
+              "id": "sbm_mv1i3yq",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_9iwus4o",
+              "type": "regenerate",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_fgiq0c8",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "food": {
+        "active": false,
+        "name": "Steak",
+        "notes": "+1 might, +1 stam, +1 hp regen",
+        "bonuses": [
+          {
+            "id": "clfb1",
+            "target": "stat:might",
+            "amount": 1
+          },
+          {
+            "id": "clfb2",
+            "target": "max:stamina",
+            "amount": 1
+          },
+          {
+            "id": "clfb3",
+            "target": "regen:hp",
+            "amount": 1
+          }
+        ]
+      },
+      "skills": [
+        {
+          "id": "sk_4glr6it",
+          "name": "Athletics",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_xufegkg",
+          "name": "Perception",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_phghsz4",
+          "name": "Endurance",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_0ma67x9",
+          "name": "Survival",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_nlkxi2k",
+          "name": "Stealth",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_e35niua",
+          "name": "Lore",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_2h2qew5",
+          "name": "Sleight",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_o84mogu",
+          "name": "Insight",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_nbfy06m",
+          "name": "Acrobatics",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_ajcb5m6",
+          "name": "Crafting",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_fu3a2hs",
+          "name": "Intimidation",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_gl98e0d",
+          "name": "Medicine",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_ueef0uf",
+          "name": "Deception",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_71qf24q",
+          "name": "Nature",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        }
+      ],
+      "abilities": [
+        {
+          "id": "clab1",
+          "name": "Warcry",
+          "kind": "warcry",
+          "costLabel": "1 stamina",
+          "costVital": "stamina",
+          "costAmount": 1,
+          "charges": 0,
+          "dice": "",
+          "notes": "The next 3 weapon attacks you make deal +1 damage for each piece of gear you are wearing."
+        },
+        {
+          "id": "clab2",
+          "name": "Mighty Blows",
+          "kind": "mighty_blows",
+          "costLabel": "X stamina",
+          "costVital": "stamina",
+          "costAmount": 1,
+          "turns": 1,
+          "dice": "",
+          "notes": "For X turns your weapon attacks deal an additional damage dice, reroll all 1's and 2's on the extra dice."
+        },
+        {
+          "id": "clab3",
+          "name": "Power Stance",
+          "kind": "power_stance",
+          "costLabel": "Passive",
+          "costVital": "none",
+          "costAmount": 0,
+          "dice": "",
+          "notes": "If you are wielding a single weapon with both hands, it counts as another weapon in your off hand and 1 attack each turn you may add double your might bonus to the damage."
+        },
+        {
+          "id": "ab_nqnbkqq",
+          "name": "Stunning strike ",
+          "kind": "generic",
+          "costLabel": "1 stamina ",
+          "costVital": "stamina",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "When attacking with the Great club, the target must succeed on a might save or be Stunned on there turn."
+        }
+      ],
+      "gear": [
+        {
+          "id": "clg1",
+          "slot": "Head",
+          "item": "Studded leather helmet ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "clgm1",
+              "type": "elemented",
+              "sub": "Fire",
+              "effect": "both",
+              "amount": 1
+            },
+            {
+              "id": "gm_00qch2z",
+              "type": "stat_mod",
+              "sub": "might",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg2",
+          "slot": "Neck",
+          "item": "Studded leather necklace ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_ru9xrqd",
+              "type": "barbed",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_trp8tx0",
+              "type": "barbed",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg4",
+          "slot": "Torso",
+          "item": "Studded Leather Chest",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "clgm3",
+              "type": "vital_mod",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 5
+            },
+            {
+              "id": "gm_hyhzrzv",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg5",
+          "slot": "Off-Hand",
+          "item": "Bone Shield",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "clgm4",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg6",
+          "slot": "Arms",
+          "item": "Leather Bracers",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "clgm5",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg7",
+          "slot": "Left Wrist / Ring",
+          "item": "Studded leather glove ",
+          "rarity": "",
+          "mods": [
+            {
+              "id": "gm_7wv4f1j",
+              "type": "stat_mod",
+              "sub": "might",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_xos3zpi",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg8",
+          "slot": "Right Wrist / Ring",
+          "item": "Studded leather glove ",
+          "rarity": "",
+          "mods": [
+            {
+              "id": "gm_v0ovaou",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_cfod4qe",
+              "type": "siphon",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg9",
+          "slot": "Legs",
+          "item": "Leather Legs",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "clgm6",
+              "type": "elemented",
+              "sub": "Water",
+              "effect": "both",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "clg10",
+          "slot": "Feet",
+          "item": "Leather Boots",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "clgm7",
+              "type": "stat_mod",
+              "sub": "might",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "g_f0h4789",
+          "slot": "Main hand ",
+          "item": "Great club ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_8m9w2fo",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "weapons": [
+        {
+          "id": "clw1",
+          "category": "Primary Weapon",
+          "name": "Great club ",
+          "range": "5 feet",
+          "attackBonus": 0,
+          "damage": "1d8",
+          "damageType": "Bludgeoning ",
+          "notes": ""
+        },
+        {
+          "id": "clw2",
+          "category": "Secondary Weapon",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        },
+        {
+          "id": "clw3",
+          "category": "Backup / Unarmed",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        }
+      ],
+      "inventory": [],
+      "notes": "Imported from warrior_cale_(3)-8q7q64.docx.\n\n• Vital scaling active: Base 5 HP + (6 Might × 5) = 35 HP; 4 Agility (2 base + 2 Leather set) = 4 Stamina; 0 Willpower = 0 Mana.\n• Defense: 5 base + 2 Tough (Torso + Off-Hand) = 7. Speed: 30 base + 5 Swift (Arms) = 35.\n• Leather Legs Elemented (Water): +1 dmg to fire type, -1 dmg from water type.\n• Steak food buff toggle starts OFF so initial sheet numbers match the DOCX verbatim.\n• Regen values weren't listed in the original DOCX (base set to 0; Leather set gives +1 Stamina regen)."
+    },
+    {
+      "id": "aaron_craig_guardian",
+      "name": "Aaron Craig",
+      "charClass": "Guardian",
+      "faction": "N/A",
+      "level": 5,
+      "rank": "Soldier",
+      "xp": 448,
+      "xpMax": 500,
+      "defense": 6,
+      "speed": 30,
+      "currencyLabel": "Universals",
+      "currency": 349,
+      "accent": "--chart-5",
+      "stats": [
+        {
+          "id": "might",
+          "name": "Might",
+          "value": 2,
+          "description": "Physical power, health, endurance",
+          "manualMod": null
+        },
+        {
+          "id": "agility",
+          "name": "Agility",
+          "value": 0,
+          "description": "Speed, dexterity, fine motor skills",
+          "manualMod": null
+        },
+        {
+          "id": "willpower",
+          "name": "Willpower",
+          "value": 3,
+          "description": "Focus, magic capacity, mental grit, perception",
+          "manualMod": null
+        },
+        {
+          "id": "luck",
+          "name": "Luck",
+          "value": 3,
+          "description": "Fortune, critical chance, social",
+          "manualMod": null
+        }
+      ],
+      "vitals": [
+        {
+          "id": "hp",
+          "name": "Health",
+          "short": "HP",
+          "current": 15,
+          "max": 5,
+          "regenBase": 0,
+          "colorVar": "--success"
+        },
+        {
+          "id": "mana",
+          "name": "Mana",
+          "short": "Mana",
+          "current": 3,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--chart-1"
+        },
+        {
+          "id": "stamina",
+          "name": "Stamina",
+          "short": "Stm",
+          "current": 3,
+          "max": 0,
+          "regenBase": 0,
+          "colorVar": "--warning"
+        }
+      ],
+      "setBonuses": [
+        {
+          "id": "sb_r1b0etq",
+          "name": "Studded leather (6/6)",
+          "mods": [
+            {
+              "id": "sbm_omm3yza",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 3
+            },
+            {
+              "id": "sbm_jne2qsj",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_wynpsat",
+              "type": "regenerate",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_0z8ghtr",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "sb_1wifuch",
+          "name": "Swift (4/4)",
+          "mods": [
+            {
+              "id": "sbm_1glwg40",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        }
+      ],
+      "food": {
+        "active": false,
+        "name": "Beef Mash",
+        "notes": "+1 might, +1 hp gen",
+        "bonuses": [
+          {
+            "id": "afb1",
+            "target": "stat:might",
+            "amount": 1
+          },
+          {
+            "id": "afb2",
+            "target": "regen:hp",
+            "amount": 1
+          }
+        ]
+      },
+      "skills": [
+        {
+          "id": "sk_vln25z5",
+          "name": "Athletics",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_now4x8b",
+          "name": "Perception",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_4bjhz17",
+          "name": "Endurance",
+          "statId": "might",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_bygwsga",
+          "name": "Survival",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_a9zf6g0",
+          "name": "Stealth",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_sh5do7p",
+          "name": "Lore",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_b7wb44p",
+          "name": "Sleight",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_lxjrmpa",
+          "name": "Insight",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_g36836l",
+          "name": "Acrobatics",
+          "statId": "agility",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_78zhrv8",
+          "name": "Crafting",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_602atmc",
+          "name": "Intimidation",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_4ibkggx",
+          "name": "Medicine",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_q8hg2n8",
+          "name": "Deception",
+          "statId": "luck",
+          "trained": false,
+          "bonus": 0
+        },
+        {
+          "id": "sk_62cmdex",
+          "name": "Nature",
+          "statId": "willpower",
+          "trained": false,
+          "bonus": 0
+        }
+      ],
+      "abilities": [
+        {
+          "id": "aab1",
+          "name": "Shielded",
+          "kind": "shielded",
+          "costLabel": "1 mana",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "Give you or target ally a shield around them equal to your luck modifier; when the shield breaks roll a d4, on a 1 gain 1 mana back."
+        },
+        {
+          "id": "aab2",
+          "name": "Taunt",
+          "kind": "taunt",
+          "costLabel": "1 mana per target",
+          "costVital": "mana",
+          "costAmount": 1,
+          "targetCount": 1,
+          "dice": "",
+          "notes": "For one minute all targets do -3 damage to everyone but you and you do +3 damage to them."
+        },
+        {
+          "id": "aab3",
+          "name": "Plus and Minus",
+          "kind": "plus_minus",
+          "costLabel": "Passive",
+          "costVital": "none",
+          "costAmount": 0,
+          "dice": "",
+          "notes": "Whenever an ally or self heals within 10 feet of you they gain 1 extra health; whenever an enemy takes any damage within 5 feet of you they take 1 additional damage of that type."
+        },
+        {
+          "id": "ab_lbpx96m",
+          "name": "Reach strike",
+          "kind": "generic",
+          "costLabel": "1 mana",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "When taking the attack action extend Staff up to 30 feet, if the staff extends 10 or more feet deals an additional 1d4 damage "
+        }
+      ],
+      "gear": [
+        {
+          "id": "ag1",
+          "slot": "Helmet",
+          "item": "Studded leather helmet ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_pldo5kw",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_acnyg2p",
+              "type": "siphon",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag2",
+          "slot": "Neck",
+          "item": "Studded leather necklace ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "agm1",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_9pr3s4l",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag3",
+          "slot": "Main Hand",
+          "item": "Reinforced staff ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "agm2",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag4",
+          "slot": "Torso",
+          "item": "Studded leather chest ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "agm3",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_itosavo",
+              "type": "stat_mod",
+              "sub": "luck",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag5",
+          "slot": "Off-Hand",
+          "item": "Bone shield ",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "agm4",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag6",
+          "slot": "Arms",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        },
+        {
+          "id": "ag7",
+          "slot": "Left Wrist / Ring",
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_fv7wvgy",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_doqd0qa",
+              "type": "elemented",
+              "sub": "Fire",
+              "effect": "both",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag8",
+          "slot": "Right Wrist / Ring",
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_enon364",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_xvvud52",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag9",
+          "slot": "Legs",
+          "item": "Bone Leg Armor",
+          "rarity": "common",
+          "mods": [
+            {
+              "id": "agm5",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "ag10",
+          "slot": "Feet",
+          "item": "",
+          "rarity": "",
+          "mods": []
+        }
+      ],
+      "weapons": [
+        {
+          "id": "aw1",
+          "category": "Primary Weapon",
+          "name": "Reinforced staff ",
+          "range": "5 feet",
+          "attackBonus": 0,
+          "damage": "1d8",
+          "damageType": "Bludgeoning ",
+          "notes": ""
+        },
+        {
+          "id": "aw2",
+          "category": "Secondary Weapon",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        },
+        {
+          "id": "aw3",
+          "category": "Backup / Unarmed",
+          "name": "",
+          "range": "",
+          "attackBonus": 0,
+          "damage": "",
+          "damageType": "",
+          "notes": ""
+        }
+      ],
+      "inventory": [],
+      "notes": "Imported from Aaron__(1)-5som0g.docx.\n\n• Vital scaling active: Base 5 HP + (4 Might × 5) = 25 HP; 0 Agility = 0 Stamina; 3 Willpower = 3 Mana.\n• Speed: 30 base + 5 Swift (Legs) = 35.\n• Bone Chest Armor Elemented (Water): +1 dmg to fire type, -1 dmg from water type.\n• Note: The original DOCX lists 'Bone set (5/5) +2 might' under Gear mods (4 bone pieces are listed in slots above).\n• Beef Mash food buff toggle starts OFF so initial sheet numbers match the DOCX verbatim.\n• Regen values weren't listed in the original DOCX (base set to 0 — adjust as needed)."
+    }
+  ],
+  "activeId": "michael_orr_warcaster"
+}
