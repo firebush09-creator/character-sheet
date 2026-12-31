@@ -9,10 +9,10 @@
       "rank": "Soldier",
       "xp": 448,
       "xpMax": 500,
-      "defense": 0,
+      "defense": 3,
       "speed": 30,
       "currencyLabel": "Universals",
-      "currency": 439,
+      "currency": 349,
       "accent": "--chart-1",
       "stats": [
         {
@@ -49,7 +49,7 @@
           "id": "hp",
           "name": "Health",
           "short": "HP",
-          "current": 20,
+          "current": 25,
           "max": 5,
           "regenBase": 2,
           "colorVar": "--success"
@@ -58,7 +58,7 @@
           "id": "mana",
           "name": "Mana",
           "short": "Mana",
-          "current": 6,
+          "current": 8,
           "max": 0,
           "regenBase": 1,
           "colorVar": "--chart-1"
@@ -67,7 +67,7 @@
           "id": "stamina",
           "name": "Stamina",
           "short": "Stm",
-          "current": 0,
+          "current": 3,
           "max": 0,
           "regenBase": 1,
           "colorVar": "--warning"
@@ -270,6 +270,16 @@
           "costAmount": 0,
           "dice": "",
           "notes": "If you have less than half your mana get +1 defense; if you have no mana get +3 defense."
+        },
+        {
+          "id": "ab_q0xxptj",
+          "name": "Repel",
+          "kind": "generic",
+          "costLabel": "1 mana",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "When making an attack with the Reinforced staff, knock back and damage everyone within 5 feet or damage and knock back one target within 10 feet of you."
         }
       ],
       "gear": [
@@ -469,63 +479,9 @@
       ],
       "inventory": [
         {
-          "id": "i1",
-          "qty": 10,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i2",
-          "qty": 10,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i3",
-          "qty": 3,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i4",
-          "qty": 10,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i5",
-          "qty": 10,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i6",
-          "qty": 10,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i7",
-          "qty": 10,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i8",
-          "qty": 10,
-          "name": "Animal Hides",
-          "notes": ""
-        },
-        {
-          "id": "i9",
-          "qty": 0,
-          "name": "",
-          "notes": ""
-        },
-        {
-          "id": "i10",
-          "qty": 10,
-          "name": "Animal Bones",
+          "id": "i_idiag82",
+          "qty": 4,
+          "name": "Rope 50 feet",
           "notes": ""
         }
       ],
@@ -540,10 +496,10 @@
       "rank": "Soldier",
       "xp": 448,
       "xpMax": 500,
-      "defense": 4,
+      "defense": 8,
       "speed": 30,
       "currencyLabel": "Universals",
-      "currency": 439,
+      "currency": 343,
       "accent": "--chart-2",
       "stats": [
         {
@@ -598,13 +554,48 @@
           "id": "stamina",
           "name": "Stamina",
           "short": "Stm",
-          "current": 5,
+          "current": 12,
           "max": 0,
           "regenBase": 0,
           "colorVar": "--warning"
         }
       ],
-      "setBonuses": [],
+      "setBonuses": [
+        {
+          "id": "sb_grvqgxj",
+          "name": "Studded leather (6/6)",
+          "mods": [
+            {
+              "id": "sbm_5jedvh7",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 3
+            },
+            {
+              "id": "sbm_il4x9qv",
+              "type": "regenerate",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_bxrhmzi",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_cs4qnkf",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        }
+      ],
       "food": {
         "active": false,
         "name": "Steak",
@@ -759,6 +750,16 @@
           "costAmount": 0,
           "dice": "",
           "notes": "Passive: gain double your agility modifier to all stealth checks and add your agility modifier to all perception checks."
+        },
+        {
+          "id": "ab_fp28413",
+          "name": "Quick shot",
+          "kind": "generic",
+          "costLabel": "1 stamina ",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "After making a Longbow attack, spend one stamina to shoot a second shot at the same or different target, no modifier damage "
         }
       ],
       "gear": [
@@ -767,24 +768,54 @@
           "slot": "Helmet",
           "item": "Studded leather helmet ",
           "rarity": "uncommon",
-          "mods": []
+          "mods": [
+            {
+              "id": "gm_ujn1dnu",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_tvpy4uc",
+              "type": "elemented",
+              "sub": "Lightning",
+              "effect": "both",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "cg2",
           "slot": "Neck",
-          "item": "",
+          "item": "Studded leather necklace ",
           "rarity": "uncommon",
-          "mods": []
+          "mods": [
+            {
+              "id": "gm_vp4tme2",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_esstv5o",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "cg3",
           "slot": "Main Hand",
-          "item": "Bone Spear",
+          "item": "Longbow ",
           "rarity": "uncommon",
           "mods": [
             {
               "id": "cgm1",
-              "type": "precision",
+              "type": "improved_critical",
               "sub": "",
               "effect": "damage",
               "amount": 1
@@ -794,9 +825,24 @@
         {
           "id": "cg4",
           "slot": "Torso",
-          "item": "",
+          "item": "Studded leather chest",
           "rarity": "uncommon",
-          "mods": []
+          "mods": [
+            {
+              "id": "gm_foatfs4",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_qwubafd",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "cg5",
@@ -823,16 +869,46 @@
         {
           "id": "cg7",
           "slot": "Left Wrist / Ring",
-          "item": "",
+          "item": "Studded leather glove",
           "rarity": "uncommon",
-          "mods": []
+          "mods": [
+            {
+              "id": "gm_w0ybs38",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_ju4hjng",
+              "type": "vital_mod",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 2
+            }
+          ]
         },
         {
           "id": "cg8",
           "slot": "Right Wrist / Ring",
-          "item": "",
+          "item": "Studded leather glove ",
           "rarity": "uncommon",
-          "mods": []
+          "mods": [
+            {
+              "id": "gm_18tqzfh",
+              "type": "stat_mod",
+              "sub": "agility",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_wz72qbk",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "cg9",
@@ -853,12 +929,12 @@
         {
           "id": "cw1",
           "category": "Primary Weapon",
-          "name": "Bone Spear",
-          "range": "5 feet",
+          "name": "Longbow ",
+          "range": "240 feet",
           "attackBonus": 0,
-          "damage": "1d6+4",
+          "damage": "1d8",
           "damageType": "piercing",
-          "notes": "Can be thrown 60 feet"
+          "notes": "Has the ability quick "
         },
         {
           "id": "cw2",
@@ -883,63 +959,9 @@
       ],
       "inventory": [
         {
-          "id": "ci1",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci2",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci3",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci4",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci5",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci6",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci7",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci8",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci9",
-          "qty": 10,
-          "name": "Animal Bones",
-          "notes": ""
-        },
-        {
-          "id": "ci10",
-          "qty": 10,
-          "name": "Animal Bones",
+          "id": "i_m4pfo3g",
+          "qty": 30,
+          "name": "Bone arrow",
           "notes": ""
         }
       ],
@@ -954,10 +976,10 @@
       "rank": "Soldier",
       "xp": 448,
       "xpMax": 500,
-      "defense": 5,
+      "defense": 6,
       "speed": 30,
       "currencyLabel": "Universals",
-      "currency": 439,
+      "currency": 349,
       "accent": "--chart-3",
       "stats": [
         {
@@ -994,7 +1016,7 @@
           "id": "hp",
           "name": "Health",
           "short": "HP",
-          "current": 35,
+          "current": 50,
           "max": 5,
           "regenBase": 0,
           "colorVar": "--success"
@@ -1012,7 +1034,7 @@
           "id": "stamina",
           "name": "Stamina",
           "short": "Stm",
-          "current": 4,
+          "current": 5,
           "max": 0,
           "regenBase": 0,
           "colorVar": "--warning"
@@ -1021,19 +1043,33 @@
       "setBonuses": [
         {
           "id": "csb1",
-          "name": "Leather set (5/5)",
+          "name": "Studded leather (6/6)",
           "mods": [
             {
               "id": "csbm1",
               "type": "stat_mod",
               "sub": "agility",
               "effect": "damage",
-              "amount": 2
+              "amount": 3
             },
             {
               "id": "csbm2",
               "type": "regenerate",
               "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_n1h2vxf",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_bovh5r2",
+              "type": "regenerate",
+              "sub": "mana",
               "effect": "damage",
               "amount": 1
             }
@@ -1194,19 +1230,36 @@
           "costAmount": 0,
           "dice": "",
           "notes": "If you are wielding a single weapon with both hands, it counts as another weapon in your off hand and 1 attack each turn you may add double your might bonus to the damage."
+        },
+        {
+          "id": "ab_nknowh5",
+          "name": "Stunning strike ",
+          "kind": "generic",
+          "costLabel": "1 stamina ",
+          "costVital": "stamina",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "When making an attack with the greatclub spend 1 stamina to stun the target, the must make a might saving throw or be stunned on there turn."
         }
       ],
       "gear": [
         {
           "id": "clg1",
           "slot": "Head",
-          "item": "Leather Helm",
-          "rarity": "common",
+          "item": "Studded Leather Helm",
+          "rarity": "uncommon",
           "mods": [
             {
               "id": "clgm1",
-              "type": "precision",
-              "sub": "",
+              "type": "elemented",
+              "sub": "Fire",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_xem2wzf",
+              "type": "stat_mod",
+              "sub": "might",
               "effect": "damage",
               "amount": 1
             }
@@ -1215,19 +1268,34 @@
         {
           "id": "clg2",
           "slot": "Neck",
-          "item": "",
-          "rarity": "",
-          "mods": []
+          "item": "Studded leather necklace ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_avlxm9b",
+              "type": "barbed",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_8ao0s74",
+              "type": "barbed",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "clg3",
           "slot": "Main Hand",
-          "item": "Bone Spear",
+          "item": "Greatclub",
           "rarity": "common",
           "mods": [
             {
               "id": "clgm2",
-              "type": "precision",
+              "type": "swift",
               "sub": "",
               "effect": "damage",
               "amount": 1
@@ -1237,15 +1305,22 @@
         {
           "id": "clg4",
           "slot": "Torso",
-          "item": "Leather Chest",
-          "rarity": "common",
+          "item": "Studded Leather Chest",
+          "rarity": "uncommon",
           "mods": [
             {
               "id": "clgm3",
-              "type": "tough",
+              "type": "improved_critical",
               "sub": "",
               "effect": "damage",
               "amount": 1
+            },
+            {
+              "id": "gm_yvh0m85",
+              "type": "vital_mod",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 5
             }
           ]
         },
@@ -1282,16 +1357,46 @@
         {
           "id": "clg7",
           "slot": "Left Wrist / Ring",
-          "item": "",
-          "rarity": "",
-          "mods": []
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_o9k3lol",
+              "type": "precision",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_zbnzbxt",
+              "type": "siphon",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "clg8",
           "slot": "Right Wrist / Ring",
-          "item": "",
-          "rarity": "",
-          "mods": []
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_skipxyv",
+              "type": "stat_mod",
+              "sub": "might",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_avtujt0",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "clg9",
@@ -1328,12 +1433,12 @@
         {
           "id": "clw1",
           "category": "Primary Weapon",
-          "name": "Bone Spear",
+          "name": "Great club",
           "range": "5 feet",
           "attackBonus": 0,
-          "damage": "1d6+6",
-          "damageType": "piercing",
-          "notes": "Can be thrown 60 feet."
+          "damage": "1d8",
+          "damageType": "Bludgeoning ",
+          "notes": "Has the ability stunning strike "
         },
         {
           "id": "clw2",
@@ -1429,10 +1534,10 @@
       "rank": "Soldier",
       "xp": 448,
       "xpMax": 500,
-      "defense": 3,
+      "defense": 7,
       "speed": 30,
       "currencyLabel": "Universals",
-      "currency": 439,
+      "currency": 349,
       "accent": "--chart-5",
       "stats": [
         {
@@ -1469,7 +1574,7 @@
           "id": "hp",
           "name": "Health",
           "short": "HP",
-          "current": 25,
+          "current": 15,
           "max": 5,
           "regenBase": 0,
           "colorVar": "--success"
@@ -1487,7 +1592,7 @@
           "id": "stamina",
           "name": "Stamina",
           "short": "Stm",
-          "current": 0,
+          "current": 3,
           "max": 0,
           "regenBase": 0,
           "colorVar": "--warning"
@@ -1496,14 +1601,48 @@
       "setBonuses": [
         {
           "id": "asb1",
-          "name": "Bone set (5/5)",
+          "name": "Studded leather (6/6)",
           "mods": [
             {
               "id": "asbm1",
               "type": "stat_mod",
-              "sub": "might",
+              "sub": "agility",
               "effect": "damage",
-              "amount": 2
+              "amount": 3
+            },
+            {
+              "id": "sbm_flmcn4z",
+              "type": "regenerate",
+              "sub": "hp",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_tetkytu",
+              "type": "regenerate",
+              "sub": "mana",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "sbm_zheukfj",
+              "type": "regenerate",
+              "sub": "stamina",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "sb_iwfbnpk",
+          "name": "Swift(4/4)",
+          "mods": [
+            {
+              "id": "sbm_updwdtx",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
             }
           ]
         }
@@ -1656,25 +1795,57 @@
           "costAmount": 0,
           "dice": "",
           "notes": "Whenever an ally or self heals within 10 feet of you they gain 1 extra health; whenever an enemy takes any damage within 5 feet of you they take 1 additional damage of that type."
+        },
+        {
+          "id": "ab_irxy94a",
+          "name": "Reach strike",
+          "kind": "generic",
+          "costLabel": "1 mana",
+          "costVital": "mana",
+          "costAmount": 1,
+          "dice": "",
+          "notes": "When attacking with the Reinforced Staff, spend one mana to extend the staff up to 30 feet, if it extends 10 or more feet, add 1d4 bludgeoning "
         }
       ],
       "gear": [
         {
           "id": "ag1",
           "slot": "Helmet",
-          "item": "",
-          "rarity": "",
-          "mods": []
+          "item": "Studded leather helmet ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_ham2nm6",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_zvyr0oj",
+              "type": "siphon",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "ag2",
           "slot": "Neck",
-          "item": "Bone Necklace",
-          "rarity": "common",
+          "item": "Studded leather necklace ",
+          "rarity": "uncommon",
           "mods": [
             {
               "id": "agm1",
-              "type": "siphon",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_olm39zz",
+              "type": "tough",
               "sub": "",
               "effect": "damage",
               "amount": 1
@@ -1684,7 +1855,7 @@
         {
           "id": "ag3",
           "slot": "Main Hand",
-          "item": "Bone Spear",
+          "item": "Reinforced staff ",
           "rarity": "common",
           "mods": [
             {
@@ -1699,14 +1870,21 @@
         {
           "id": "ag4",
           "slot": "Torso",
-          "item": "Bone Chest Armor",
-          "rarity": "common",
+          "item": "Studded leather chest ",
+          "rarity": "uncommon",
           "mods": [
             {
               "id": "agm3",
-              "type": "elemented",
-              "sub": "Water",
-              "effect": "both",
+              "type": "tough",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_czp1e5j",
+              "type": "stat_mod",
+              "sub": "luck",
+              "effect": "damage",
               "amount": 1
             }
           ]
@@ -1736,16 +1914,46 @@
         {
           "id": "ag7",
           "slot": "Left Wrist / Ring",
-          "item": "",
-          "rarity": "",
-          "mods": []
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_wu6arh0",
+              "type": "improved_critical",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_hm66qfh",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "ag8",
           "slot": "Right Wrist / Ring",
-          "item": "",
-          "rarity": "",
-          "mods": []
+          "item": "Studded leather glove ",
+          "rarity": "uncommon",
+          "mods": [
+            {
+              "id": "gm_1r1madr",
+              "type": "swift",
+              "sub": "",
+              "effect": "damage",
+              "amount": 1
+            },
+            {
+              "id": "gm_wwli400",
+              "type": "elemented",
+              "sub": "Fire",
+              "effect": "both",
+              "amount": 1
+            }
+          ]
         },
         {
           "id": "ag9",
@@ -1868,5 +2076,5 @@
     }
   ],
   "activeId": "michael_orr_warcaster",
-  "updatedAt": "2026-12-31T21:57:33.553Z"
+  "updatedAt": "2026-12-31T22:51:15.664Z"
 }
